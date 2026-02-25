@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smooth Scroll</h1>
+
+    <label for="speed">Scroll Speed</label>
+    <div class="speed-control">
+      <input type="range" id="speed" min="1" max="10" value="3" step="0.5">
+      <span id="speed-value">3</span>
+    </div>
+    <div class="speed-labels">
+      <span>Slow</span>
+      <span>Fast</span>
+    </div>
+
+    <label for="delay">Start Delay</label>
+    <div class="speed-control">
+      <input type="range" id="delay" min="0" max="10" value="3" step="1">
+      <span id="delay-value">3s</span>
+    </div>
+    <div class="speed-labels">
+      <span>None</span>
+      <span>10s</span>
+    </div>
+
+    <button id="start">Start Scroll</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
